@@ -6,6 +6,8 @@ A real-time collaborative whiteboard. Create a board, share the link, and draw t
 
 It runs on Render's free plan, so if nobody has used it recently, the first load can take about a minute while it wakes up.
 
+![BoardBuddy: two people planning a product launch on the same board, with a live cursor showing where Riya is](docs/screenshot.png)
+
 ## Features
 
 - **Accounts:** sign up and log in. Passwords are hashed and sessions use secure cookies.
