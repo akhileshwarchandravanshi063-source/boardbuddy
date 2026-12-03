@@ -27,11 +27,11 @@ const siteMetadata = {
   socialBanner: `${SITE_URL}/images/social-banner.png`,
 
   // social links
-  linkedIn: 'https://www.linkedin.com/in/moyaqoob/',
-  twitter: 'https://x.com/aliyaqoob_',
+  linkedIn: 'https://www.linkedin.com/in/akhileshwar-chandravanshi-583838312',
+  twitter: 'https://x.com/senseialbedo3',
 
   // contacts
-  email: 'moyaqoob28@gmail.com',
+  email: 'akhileshwarchandravanshi063@gmail.com',
 };
 
 export default siteMetadata;
