@@ -52,6 +52,14 @@ bun run start    # one server on $PORT serving the site, API and WebSockets
 
 Set `DATABASE_URL` to your Postgres database, and serve the app over HTTPS. In production, session cookies are marked `Secure`.
 
+### Deploy for free (Render + Neon)
+
+1. Create a free Postgres database on [Neon](https://neon.tech) and copy its connection string.
+2. On [Render](https://render.com), choose **New → Blueprint**, pick this repo, and paste the connection string as `DATABASE_URL`.
+3. Render builds the [Dockerfile](Dockerfile) using [render.yaml](render.yaml) and gives you an `https://….onrender.com` URL.
+
+The free Render plan sleeps after 15 minutes without visitors, so the first visit afterwards takes about a minute.
+
 ## Keyboard shortcuts
 
 | Key | Action |
