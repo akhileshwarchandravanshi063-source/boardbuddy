@@ -2,6 +2,10 @@
 
 A real-time collaborative whiteboard. Create a board, share the link, and draw together live.
 
+**Live demo: https://boardbuddy-eh8l.onrender.com**
+
+It runs on Render's free plan, so if nobody has used it recently, the first load can take about a minute while it wakes up.
+
 ## Features
 
 - **Accounts:** sign up and log in. Passwords are hashed and sessions use secure cookies.
