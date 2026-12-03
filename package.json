@@ -1,38 +1,13 @@
 {
-  "name": "Sketch.io",
+  "name": "boardbuddy",
   "private": true,
-  "packageManager": "bun@1.3.11",
-  "engines": {
-    "node": ">=18"
-  },
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
+  "type": "module",
+  "workspaces": ["client", "server"],
   "scripts": {
-    "dev": "turbo run dev",
-    "build": "turbo run build",
-    "start": "turbo run start",
-    "start:frontend": "turbo run start:frontend --filter=Sketch.io-frontend",
-    "start:backend": "turbo run start:backend --filter=Sketch.io-backend",
-    "start:websocket": "turbo run start:websocket --filter=Sketch.io-websocket",
-    "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types",
-    "db:deploy": "turbo run db:deploy",
-    "generate": "turbo run generate"
-  },
-  "dependencies": {
-    "react-spinners": "^0.15.0"
-  },
-  "devDependencies": {
-    "@types/bun": "^1.2.5",
-    "@types/lodash": "^4.17.16",
-    "prettier": "^3.5.3",
-    "turbo": "^2.4.4",
-    "typescript": "5.8.2",
-    "zod": "^3.24.2"
-  },
-  "module": "index.ts",
-  "type": "module"
+    "db:up": "docker compose up -d db",
+    "dev": "bun --filter '*' dev",
+    "build": "bun --filter client build",
+    "start": "bun --filter server start",
+    "typecheck": "bun --filter '*' typecheck"
+  }
 }
